@@ -3,13 +3,15 @@ __pycache__/
 .pytest_cache/
 dist/
 build/
+.DS_Store
 node_modules/
 apps/desktop/dist/
+packages/*/dist/
 apps/desktop/src-tauri/target/
+*.tsbuildinfo
 *.pyc
 *.pyo
 *.pyd
 *.db
 *.sqlite
 *.sqlite3
-

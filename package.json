@@ -1,0 +1,22 @@
+{
+  "name": "open-novel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.9.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build:core && npm run build:cli && npm run build:desktop",
+    "build:core": "npm run build --workspace @open-novel/core",
+    "build:cli": "npm run build --workspace @open-novel/cli",
+    "build:desktop": "npm run build --workspace open-novel-desktop",
+    "dev:desktop": "npm run dev --workspace open-novel-desktop"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "typescript": "^5.9.3"
+  }
+}

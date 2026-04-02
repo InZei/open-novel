@@ -35,8 +35,8 @@ novel-project/
   reports/
     consistency/
     revisions/
-  .open_novel/
-    canon.sqlite3
+  .novel/
+    state.sqlite
     runs/
 ```
 
@@ -104,7 +104,7 @@ These are model-agnostic orchestration roles. Provider-specific LLM execution is
 1. User issues a task.
 2. Harness loads project config and validates the workspace.
 3. Director selects required files and data slices.
-4. Harness writes a run folder under `.open_novel/runs/<run_id>/`.
+4. Harness writes a run folder under `.novel/runs/<run_id>/`.
 5. Agents emit plan, context summary, and candidate changes.
 6. User reviews diff / reports.
 7. Accepted changes are persisted and recorded in SQLite.
@@ -118,4 +118,3 @@ The current scaffold targets these flows:
 3. Generate a chapter task brief using existing outline context.
 4. Produce a consistency report skeleton.
 5. Keep the desktop shell aligned with the final product interaction model.
-
