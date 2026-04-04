@@ -111,7 +111,7 @@ function assertSchemaVersion(value: Record<string, unknown>, filePath: string): 
 
 export function defaultNovelState(): NovelState {
   return {
-    current_step: "drafting",
+    current_step: "project_initialized",
     locked_chapter: null,
     last_check: null,
     validation_status: {},
@@ -328,7 +328,10 @@ export async function ensureProjectInitialized(root: string, title: string, lang
     writeText(path.join(paths.bibleDir, "style-guide.md"), styleGuideTemplate()),
     writeText(path.join(paths.bibleDir, "world.md"), worldTemplate()),
     writeText(path.join(paths.bibleDir, "changelog.md"), bibleChangelogTemplate()),
+    writeText(path.join(paths.outlineDir, "story-setup.md"), "# Story Setup\n\n- Protagonist: TBD\n- Goal: TBD\n- Core Conflict: TBD\n- Ending Direction: TBD\n"),
     writeText(path.join(paths.outlineDir, "arcs.md"), arcsTemplate()),
+    writeText(path.join(paths.outlineDir, "book-outline.md"), "# Book Outline\n\n## Act 1\n- TBD\n"),
+    writeText(path.join(paths.outlineDir, "chapter-roadmap.md"), "# Chapter Roadmap\n\n- TBD\n"),
     writeText(path.join(paths.outlineDir, "timeline.md"), timelineTemplate()),
     writeText(chapterCardPath(paths, "ch001"), chapterCardTemplate("ch001")),
     writeText(sceneCardsPath(paths, "ch001"), sceneCardsTemplate("ch001")),
