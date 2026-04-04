@@ -1,0 +1,7 @@
+interface:
+  display_name: "Novel Workbench"
+  short_description: "Plan, draft, normalize, and review a novel workspace."
+  default_prompt: "Use $novel-workbench to plan, draft, and normalize a novel project with chapter cards, ledgers, and reviewable draft changes."
+
+policy:
+  allow_implicit_invocation: true
