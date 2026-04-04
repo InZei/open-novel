@@ -1,5 +1,5 @@
 #!/usr/bin/env node
 import { runCli } from "../dist/lib/runtime.js";
-import { main } from "../dist/tools/create_scene_cards.js";
+import { main } from "../dist/tools/review_chapter.js";
 
 await runCli(main);

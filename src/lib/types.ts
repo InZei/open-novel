@@ -107,9 +107,13 @@ export interface ChaptersLedger {
 }
 
 export interface StyleMetrics {
+  textLength: number;
   sentenceCount: number;
   avgSentenceLength: number;
   dialogueRatio: number;
   avgParagraphLength: number;
   expositionSignals: number;
+  openingRiskSignals: string[];
+  openingHookSignals: string[];
+  endingHookSignals: string[];
 }

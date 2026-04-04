@@ -1,23 +1,22 @@
 # Workflow
 
-## Creative Layer
+Keep the visible workflow short.
 
-1. Inspect the project.
-2. Choose chapter context or quick draft mode.
-3. Write or revise the chapter text.
+## Default Flow
 
-## Normalization Layer
+1. `init_project`
+2. `bootstrap_novel`
+3. `draft_chapter`
+4. write prose directly
+5. `review_chapter`
+6. `apply_patch`
+7. `export_manuscript` when needed
 
-1. Ensure a chapter card exists.
-2. Ensure scene cards exist or backfill them from the draft.
-3. Prefer `scripts/normalize_chapter.js` for the standard normalization pass.
-4. Apply the accepted draft through `apply_patch`.
-5. Sync canon and ledgers.
-6. Review project progress.
+## Notes
 
-## Quick Draft
-
-Use `quick_draft_mode` when the user wants to preserve momentum. Keep the chapter in `sandbox` or `rough` until scene cards, checks, and sync are completed.
+- Use `chapter_context` only when the model needs a tighter retrieval slice.
+- Use `chapter-title-method.md` only when the project really wants titled chapters.
+- Use `authenticity-and-de-ai-pass.md` only after the structure is already acceptable.
 
 ## Orchestration Rule
 

@@ -2,3 +2,6 @@ version: 1
 project:
   title: My Novel
   language: zh-CN
+defaults:
+  paragraph_mode: web-serial-natural
+  chapter_title_mode: optional
